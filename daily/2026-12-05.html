@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="theme-color" content="#4a2415">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>潮向 | 建材家居行业日报 | 2026-12-05</title>
+    <style>
+
+        :root{--ink:#2b1d14;--ink-soft:#5a4636;--muted:#8a7461;--paper:#f7f1e6;--paper-2:#efe5d3;--card:#fffaf2;--terra:#a8492a;--amber:#c27a2c;--bronze:#9c7a4a;--gold:#c9a063;--line:#e3d5bd;
+        --serif:'Songti SC','STSong','Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC','Source Han Serif CN',SimSun,serif;
+        --sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{background:var(--paper)}
+        body{font-family:var(--sans);color:var(--ink);line-height:1.85;background:var(--paper);
+          background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1px),radial-gradient(rgba(120,80,40,.035) 1px,transparent 1px),linear-gradient(180deg,#f9f4ea,#f3eadb);
+          background-size:3px 3px,7px 7px,100% 100%;background-position:0 0,2px 3px,0 0;-webkit-font-smoothing:antialiased}
+        a{color:var(--terra)}
+        .hero{position:relative;overflow:hidden;text-align:center;color:#f8ecd9;padding:4.2rem 1.5rem 3rem;
+          background:radial-gradient(120% 90% at 50% 0%,#7a3a20 0%,#4a2415 55%,#2e170d 100%)}
+        .hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(255,220,170,.035) 0 1px,transparent 1px 6px);pointer-events:none}
+        .hero::after{content:'';position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);width:min(680px,86%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+        .hero-title{font-family:var(--serif);font-size:2.9rem;font-weight:600;letter-spacing:1.1rem;padding-left:1.1rem;position:relative;color:#f6e7cf}
+        .hero-title b{color:var(--gold);font-weight:700}
+        .hero-subtitle{position:relative;font-size:.82rem;letter-spacing:.5rem;padding-left:.5rem;color:#d9bf98;margin:.4rem 0 1.6rem}
+        .hero-subtitle::before,.hero-subtitle::after{content:'—';margin:0 .8rem;color:var(--gold);opacity:.7}
+        .hero-theme{position:relative;font-family:var(--serif);font-size:1.22rem;line-height:1.75;max-width:680px;margin:0 auto 1.6rem;color:#fbefdc}
+        .hero-meta{position:relative;display:flex;justify-content:center;align-items:center;gap:1.1rem;flex-wrap:wrap;font-size:.85rem;color:#e2c9a4;letter-spacing:.05rem}
+        .hero-meta .sep{width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+        .hero-link{position:relative;display:inline-block;margin-top:1.3rem;padding:.35rem 1.1rem;border:1px solid rgba(201,160,99,.6);border-radius:999px;color:var(--gold);text-decoration:none;font-size:.82rem;letter-spacing:.1rem}
+        .hero-link:hover{background:rgba(201,160,99,.12)}
+        .overview,.key-changes,.content,.risk-follow{max-width:820px;margin:0 auto;padding-left:1.75rem;padding-right:1.75rem}
+        .overview{padding-top:3rem;padding-bottom:1.5rem}
+        .overview h2,.key-changes h2{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--ink);letter-spacing:.2rem;margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+        .overview h2::after,.key-changes h2::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bronze),transparent)}
+        .overview p{font-family:var(--serif);font-size:1.02rem;line-height:2.05;color:var(--ink-soft);text-indent:2em}
+        .overview p::first-letter{color:var(--terra);font-size:1.5em;font-weight:700}
+        .key-changes{padding-bottom:2rem}
+        .key-changes ul{list-style:none;counter-reset:k}
+        .key-changes li{counter-increment:k;position:relative;padding:1rem 0 1rem 3.2rem;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--ink-soft)}
+        .key-changes li::before{content:counter(k,decimal-leading-zero);position:absolute;left:0;top:.85rem;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--amber);font-style:italic}
+        .key-changes .impact{margin-top:1.3rem;padding:1rem 1.2rem;background:linear-gradient(90deg,rgba(168,73,42,.08),rgba(168,73,42,0));border-left:3px solid var(--terra);font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1rem}
+        .risk-follow{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;padding-bottom:1rem}
+        .risk-follow .box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.4rem 1.4rem 1.1rem;position:relative;box-shadow:0 1px 0 #fff inset,0 10px 30px -18px rgba(90,50,20,.35)}
+        .risk-follow .box::before{content:'';position:absolute;top:0;left:1.4rem;right:1.4rem;height:2px;background:var(--terra)}
+        .risk-follow .box.follow::before{background:var(--bronze)}
+        .risk-follow .box h3{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:.12rem;margin-bottom:.7rem;color:var(--ink)}
+        .risk-follow .box ul{list-style:none}
+        .risk-follow .box li{position:relative;padding:.45rem 0 .45rem 1.1rem;font-size:.88rem;line-height:1.75;color:var(--ink-soft)}
+        .risk-follow .box li::before{content:'';position:absolute;left:0;top:1.05rem;width:5px;height:5px;transform:rotate(45deg);background:var(--terra)}
+        .risk-follow .box.follow li::before{background:var(--bronze)}
+        .content{padding-bottom:2.5rem}
+        .section-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:3.2rem 0 .3rem;color:var(--amber);font-size:1rem}
+        .section-divider::before,.section-divider::after{content:'';width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--bronze))}
+        .section-divider::after{transform:scaleX(-1)}
+        .section-title{font-family:var(--serif);text-align:center;font-size:1.55rem;font-weight:600;letter-spacing:.35rem;color:var(--ink);margin-bottom:1.6rem}
+        .section-title .count{font-family:var(--sans);font-size:.75rem;letter-spacing:.05rem;font-weight:400;color:var(--muted);margin-left:.4rem;padding:.1rem .55rem;border:1px solid var(--line);border-radius:999px;vertical-align:middle}
+        .news-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.6rem 1.7rem 1.3rem;margin-bottom:1.2rem;box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(90,50,20,.45);transition:transform .2s,box-shadow .2s}
+        .news-item:hover{transform:translateY(-2px);box-shadow:0 18px 40px -22px rgba(90,50,20,.55)}
+        .tags-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.8rem}
+        .tags-row span{display:inline-block;padding:.12rem .65rem;border-radius:2px;color:#fff;font-size:.7rem;letter-spacing:.08rem;font-weight:500}
+        .tags-row .cat-tag{background:transparent!important;color:var(--bronze);border:1px solid var(--gold)}
+        .news-title{font-family:var(--serif);font-size:1.2rem;font-weight:700;line-height:1.55;color:var(--ink);margin-bottom:.7rem}
+        .news-summary{font-size:.93rem;line-height:1.9;color:var(--ink-soft);margin-bottom:.9rem}
+        .insight,.biz-impact{font-size:.87rem;line-height:1.8;padding:.65rem .95rem;margin-bottom:.5rem;border-radius:2px}
+        .insight{background:#f6ead8;border-left:2px solid var(--amber);color:#5e3d1c}
+        .biz-impact{background:#f3e0d6;border-left:2px solid var(--terra);color:#6a2d18}
+        .insight strong,.biz-impact strong{font-family:var(--serif)}
+        .news-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.78rem;color:var(--muted);letter-spacing:.03rem}
+        .news-meta a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(168,73,42,.3)}
+        .news-meta a:hover{border-bottom-color:var(--terra)}
+        .footer{max-width:820px;margin:1rem auto 0;padding:2.4rem 1.5rem 3rem;text-align:center;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);letter-spacing:.05rem}
+        .footer b{font-family:var(--serif);color:var(--terra)!important}
+        @media (max-width:768px){
+          .hero{padding:3.2rem 1.2rem 2.6rem}.hero-title{font-size:2.2rem;letter-spacing:.7rem;padding-left:.7rem}
+          .hero-theme{font-size:1.05rem}.hero-meta{gap:.7rem;font-size:.78rem}
+          .overview,.key-changes,.content,.risk-follow{padding-left:1.1rem;padding-right:1.1rem}
+          .risk-follow{grid-template-columns:1fr}.news-item{padding:1.25rem 1.15rem 1rem}
+          .section-title{font-size:1.3rem;letter-spacing:.2rem}.section-divider::before,.section-divider::after{width:50px}
+          .key-changes li{padding-left:2.6rem}.overview p{font-size:.98rem}}
+    
+    </style>
+</head>
+<body>
+
+<!-- 顶部区 -->
+<div class="hero">
+    <div class="hero-title">潮 <b>向</b></div>
+    <div class="hero-subtitle">建材家居行业日报</div>
+    <div class="hero-theme">设计周把艺术肌理与功能墙面做成可触摸样本，定制龙头则把增量改写为存量转化与装企协同</div>
+    <div class="hero-meta">
+        <span>2026-12-05 星期六</span>
+        <span class="sep"></span>
+        <span>8 条事件</span>
+        <span class="sep"></span>
+        <span>本次识别 7 个状态库新增事件</span>
+    </div>
+    <a class="hero-link" href="https://christopherx911225.github.io/chaowxiang-daily/" target="_blank">查看历史日报 →</a>
+</div>
+
+<!-- 今日概览 -->
+<div class="overview">
+    <h2>◆ 今日概览</h2>
+    <p>政策与标准端，北京「好房子」实施意见鼓励家装企业推出存量房局部改造方案与室内装修改造集成包，并推广高品质、绿色建材，使旧改交付与材料品质进入城市住房品质提升叙事。企业端，立邦在广州设计周以「立·场」沉浸展把魔术漆肌理与珠峰功能墙面做成同一观展动线；欧派等五家定企说明会则共识转向存量转化、装企绑定、海外与AI，索菲亚终端收款风波同步抬高加盟风控关注。同时，卡百利设计师年度盛典今晚落子广州馆外，南宁家博会进入次日比价；门墙柜一体化订单过四成与郴州瓷砖改色流程标准化，分别指向定制交付分档与局改工艺纪律。</p>
+</div>
+
+<!-- 关键变化 -->
+<div class="key-changes">
+    <h2>◆ 关键变化</h2>
+    <ul>
+        <li>立邦把艺术肌理与功能演示做成同一套沉浸路径，导致设计师现场评价标准抬升，意味着区域艺术墙面品牌必须以样板可感与施工可复现应对，而不是只靠概念词。</li>
+<li>定制龙头说明会集体把增量从铺店改写为存量转化与装企协同，导致渠道竞争焦点转向单店质量与绑定深度，意味着成品定制验证期更要守住利润与交付，而不是追求签约数。</li>
+<li>索菲亚授权店收款争议与北京「好房子」局部改造鼓励并行出现，导致信任成本与政策叙事同时升温，意味着焕新与定制订单更需要合同、对公收款与材料证明闭环。</li>
+
+    </ul>
+    <p class="impact">影响判断：对行业整体偏正面偏谨慎。设计周与政策都在抬高可验证交付的权重，利好健康材料与局改；但定企磨底与加盟风控事件提示现金与终端纪律仍是硬约束，勿把展会热闹写成需求反转。</p>
+</div>
+
+<!-- 风险与后续 -->
+<div class="risk-follow">
+    <div class="box risk">
+        <h3>⚠ 风险与不确定性</h3>
+        <ul><li>展会热闹≠成交结构清晰：广州设计周与南宁家博会仍在进行，现场询价是否转化为可复制订单尚待会后复盘。</li>
+<li>加盟与私人收款风险外溢：头部定企终端争议可能抬高消费者对全款预付的戒心，区域装企/经销合作需同步强化资金与排产透明。</li>
+</ul>
+    </div>
+    <div class="box follow">
+        <h3>👁 后续关注</h3>
+        <ul><li>跟踪广州设计周后半程艺术涂料与木作涂装展位的设计师互动与样板反馈。</li>
+<li>监测南宁家博会闭幕日的套餐价格带与旧改询价占比。</li>
+<li>关注长沙安团家博会（12月12–13日）对湖南本地涂料、定制与焕新的现场比价。</li>
+<li>跟踪定企四季度减值与毛利是否企稳，以及装企渠道订单质量变化。</li>
+</ul>
+    </div>
+</div>
+
+<!-- 四大新闻板块 -->
+<div class="content">
+
+        <div class="section-divider">★</div>
+        <h2 class="section-title">今日头条 <span class="count">2条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">艺术涂料</span>
+            </div>
+            <h3 class="news-title">立邦以「立·场」沉浸展登陆广州设计周，魔术漆肌理与珠峰功能墙面同台</h3>
+            <p class="news-summary">12月4日，立邦在广州设计周以「立·场」沉浸式展厅亮相，回字形动线串联魔术漆回廊、珠峰四境、星芒天梯与魔方样板区，把墙面肌理、色彩趋势与空气净化、隔热、防磕碰等功能演示放在同一套观展路径中，并配发空间美学与质感工艺分享会。</p>
+            <div class="insight"><strong>💡 洞察：</strong>头部品牌正在把艺术效果与可验证功能绑成同一体验包，设计师选材现场比的是可触摸样板与施工体系，而不是单点口号。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚涂料号应对照样板房与装企/设计师渠道，强化艺术墙面+健康材料+施工标准的组合表达，避免把功能点拆成孤立卖点。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-04</span>
+                <span class="sources"><a href="https://www.27580.cn/important/210012.html" target="_blank">中外涂料网</a></span>
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">企业战略</span>
+            </div>
+            <h3 class="news-title">欧派等五家定企三季报说明会：行业仍在磨底，增量转向存量、装企与海外</h3>
+            <p class="news-summary">12月4日，泛家居圈梳理欧派、志邦、金牌、好莱客、我乐近期业绩说明会口径：收入普降、利润深跌；渠道由招商开店转向选店与绑定装企，大宗业务集体收缩；海外与AI被提升为核心增长议题，降本增效成共同动作。</p>
+            <div class="insight"><strong>💡 洞察：</strong>定制龙头的共识是规模让位质量，真正可复制的增量在存量转化效率与装企协同深度，而非继续铺店。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚成品定制应继续以利润与现金为约束，优先稳住金煌配套与门墙柜轻高定交付能力，装企渠道验证先于盲目拓店。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-04</span>
+                <span class="sources"><a href="https://finance.sina.com.cn/roll/2026-12-04/doc-inkayizp5198166.shtml" target="_blank">新浪财经</a></span>
+            </div>
+        </div>
+
+
+        <div class="section-divider">♥</div>
+        <h2 class="section-title">行业脉搏 <span class="count">3条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">渠道风险</span>
+            </div>
+            <h3 class="news-title">索菲亚滨州授权店收款风波发酵，同日IR强调旧房翻新与全案定制转型</h3>
+            <p class="news-summary">12月3日泰山财经报道，索菲亚山东滨州授权门店出现联系不畅与私人收款争议，叠加多地加盟店投诉；公司前三季度营收同比降24.06%、归母净利降75.09%。12月4日投资者交流会上，管理层称将稳步推进旧房翻新与全案定制，并以「1+N+X」渠道下沉。</p>
+            <div class="insight"><strong>💡 洞察：</strong>加盟扩张在下行周期更容易暴露终端收款与订单入系统漏洞，品牌信任成本被重新计价。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>对蓝天豚与金煌等伙伴而言，定制与焕新订单应坚持对公收款、合同与排产可追溯；经销商陪跑要先把风控流程写进合作约定。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-04</span>
+                <span class="sources"><a href="https://finance.sina.com.cn/cj/2026-12-03/doc-inkavunm0411705.shtml" target="_blank">新浪财经</a></span>
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">设计师渠道</span>
+            </div>
+            <h3 class="news-title">卡百利「觅色」设计师年度盛典今晚在广州举行，馆外派对争夺设计周粘性</h3>
+            <p class="news-summary">12月5日晚，卡百利将在广州猎德片区举办「觅色·卡百利——2026设计师年度盛典」，以酒吧场景、脱口秀、墙面艺术时装秀与年度设计奖组合，把设计周公域流量延伸到馆外夜间社群；「觅色」IP此前已覆盖城市沙龙、游学与展厅共创。</p>
+            <div class="insight"><strong>💡 洞察：</strong>艺术漆品牌的设计师经营，正从展位发资料转向长期关系与情绪价值，馆外场景成为差异化触达手段。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚设计师渠道（长沙/南宁）可借鉴「先给成长价值再谈选材」节奏，但现阶段仍应以样板与施工标准落地为主，不宜铺大额活动预算。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-05</span>
+                <span class="sources"><a href="https://www.27580.cn/important/209401.html" target="_blank">中外涂料网</a></span>
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#8a6a4a">延续</span>
+                <span class="cat-tag">区域展会</span>
+            </div>
+            <h3 class="news-title">南宁华夏家博会进入次日，涂料、橱柜与旧房翻新继续同场比价</h3>
+            <p class="news-summary">12月4日至6日，南宁华夏家博会在南宁国际会展中心举行。展会覆盖建材、家具、全屋定制与旧房翻新等品类，线上预约可免费领票，现场仍是广西终端集中比价窗口；昨日日报已报开幕，今日进入第二日成交观察期。</p>
+            <div class="insight"><strong>💡 洞察：</strong>广西窗口仍在，但真正可带走的是现场对交付周期、材料健康证明与局部改造套餐的询价结构。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>南宁设计师与经销商陪跑可借展会窗口收集竞品套餐与旧改询价，服务蓝天豚涂料与定制在广西的验证样本，不做无边界整装承诺。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-05</span>
+                <span class="sources"><a href="https://www.zhanxunwang.com/news/3879.html" target="_blank">展讯网</a></span>
+            </div>
+        </div>
+
+
+        <div class="section-divider">⚡</div>
+        <h2 class="section-title">趋势与信号 <span class="count">2条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">成品定制</span>
+            </div>
+            <h3 class="news-title">门墙柜一体化订单占比过四成后，行业开始按「能不能一起交付」分档</h3>
+            <p class="news-summary">九正建材网近日梳理行业口径称，门墙柜一体化订单占比已超过四成，并按多品类协同交付完整度对主流品牌分档，强调同色同批、界面责任与工期协同；同时指出宣称一体化者众，但能把地门墙柜收口到同一售后接口的仍有限。</p>
+            <div class="insight"><strong>💡 洞察：</strong>一体化已从营销话术变为订单结构，渠道选品标准从「柜子好不好」转向「多品类能否一次交付」。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚美学定制应把橱衣柜向门墙柜的延伸建立在工厂色材工艺与安装收口能力上，轻高定叙事要能落到可验收的同色同批参数。</div>
+            <div class="news-meta">
+                <span class="date">2026-11-10</span>
+                <span class="sources"><a href="https://www.jc001.cn/article/980576.html" target="_blank">九正建材网</a></span>
+            </div>
+        </div>
+
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">局部焕新</span>
+            </div>
+            <h3 class="news-title">湖南郴州旧房瓷砖免敲改色强调基面预处理，适用边界与质保写入合同</h3>
+            <p class="news-summary">12月前后湖南郴州本地服务商公开迭代瓷砖免敲改色流程：先排查空鼓渗水与釉面粉化，再除油打磨、涂界面底漆、薄涂多遍并做样板确认；明确淋浴区、地面、露台为高风险区，把勘测、工序与质保范围写入合同，回应起皮色差投诉。</p>
+            <div class="insight"><strong>💡 洞察：</strong>局改品类正在从「低价快刷」转向可劝退、可验收的工艺纪律，基层预处理成为竞争分水岭。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>涂装装瓷砖改色与厨卫轻改应坚持勘测劝退与样板确认，用材料背书换信任，而不是承接不适合涂层的泡水与外露场景。</div>
+            <div class="news-meta">
+                <span class="date">2026-11-12</span>
+                <span class="sources"><a href="https://www.qujie.cn/News/hn2/2026/774.html" target="_blank">趣街空间</a></span>
+            </div>
+        </div>
+
+
+        <div class="section-divider">⚖</div>
+        <h2 class="section-title">政策与数据 <span class="count">1条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">政策法规</span>
+            </div>
+            <h3 class="news-title">北京印发「好房子」实施意见，鼓励局部改造集成包并推广绿色建材</h3>
+            <p class="news-summary">北京市住建委、市规划自然资源委印发《北京市推进“好房子”建设持续提升住房品质的实施意见》（京建发〔2026〕418号，11月30日印发，近日公开）。意见提出到2030年老房子改造成「好房子」取得明显进展，鼓励家装企业推出存量房整体改善与局部改造方案，推广高品质与绿色建材，并在老旧小区改造中提供室内装修改造集成包。</p>
+            <div class="insight"><strong>💡 洞察：</strong>一线城市把「好房子」从新建标准延伸到存量局部改造与绿色材料采购，局改与健康材料获得政策叙事支撑。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>对湖南验证期的蓝天豚而言，可把墙面焕新、厨卫轻改与健康材料证明写成可对标的交付包，但勿把外地补贴细则直接写成本地承诺。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-02</span>
+                <span class="sources"><a href="https://www.beijing.gov.cn/zhengce/gfxwj/202612/t20261202_4963352.html" target="_blank">首都之窗</a></span>
+            </div>
+        </div>
+
+</div>
+
+<!-- 页脚 -->
+<div class="footer">
+    <p>数据来源：中国建筑材料流通协会、中国建筑材料联合会、新华网、财经媒体等</p>
+    <p style="margin-top:0.5rem">由 <b style="color:var(--gold)">「潮向」情报系统</b> 自动生成</p>
+</div>
+
+</body>
+</html>
