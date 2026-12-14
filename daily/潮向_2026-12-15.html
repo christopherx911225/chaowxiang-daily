@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="theme-color" content="#4a2415">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>潮向 | 建材家居行业日报 | 2026-12-15</title>
+    <style>
+        :root{--ink:#2b1d14;--ink-soft:#5a4636;--muted:#8a7461;--paper:#f7f1e6;--paper-2:#efe5d3;--card:#fffaf2;--terra:#a8492a;--amber:#c27a2c;--bronze:#9c7a4a;--gold:#c9a063;--line:#e3d5bd;
+        --serif:'Songti SC','STSong','Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC','Source Han Serif CN',SimSun,serif;
+        --sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{background:var(--paper)}
+        body{font-family:var(--sans);color:var(--ink);line-height:1.85;background:var(--paper);
+          background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1px),radial-gradient(rgba(120,80,40,.035) 1px,transparent 1px),linear-gradient(180deg,#f9f4ea,#f3eadb);
+          background-size:3px 3px,7px 7px,100% 100%;background-position:0 0,2px 3px,0 0;-webkit-font-smoothing:antialiased}
+        a{color:var(--terra)}
+        .hero{position:relative;overflow:hidden;text-align:center;color:#f8ecd9;padding:4.2rem 1.5rem 3rem;
+          background:radial-gradient(120% 90% at 50% 0%,#7a3a20 0%,#4a2415 55%,#2e170d 100%)}
+        .hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(255,220,170,.035) 0 1px,transparent 1px 6px);pointer-events:none}
+        .hero::after{content:'';position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);width:min(680px,86%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+        .hero-title{font-family:var(--serif);font-size:2.9rem;font-weight:600;letter-spacing:1.1rem;padding-left:1.1rem;position:relative;color:#f6e7cf}
+        .hero-title b{color:var(--gold);font-weight:700}
+        .hero-subtitle{position:relative;font-size:.82rem;letter-spacing:.5rem;padding-left:.5rem;color:#d9bf98;margin:.4rem 0 1.6rem}
+        .hero-subtitle::before,.hero-subtitle::after{content:'—';margin:0 .8rem;color:var(--gold);opacity:.7}
+        .hero-theme{position:relative;font-family:var(--serif);font-size:1.22rem;line-height:1.75;max-width:680px;margin:0 auto 1.6rem;color:#fbefdc}
+        .hero-meta{position:relative;display:flex;justify-content:center;align-items:center;gap:1.1rem;flex-wrap:wrap;font-size:.85rem;color:#e2c9a4;letter-spacing:.05rem}
+        .hero-meta .sep{width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+        .hero-link{position:relative;display:inline-block;margin-top:1.3rem;padding:.35rem 1.1rem;border:1px solid rgba(201,160,99,.6);border-radius:999px;color:var(--gold);text-decoration:none;font-size:.82rem;letter-spacing:.1rem}
+        .hero-link:hover{background:rgba(201,160,99,.12)}
+        .overview,.key-changes,.content,.risk-follow{max-width:820px;margin:0 auto;padding-left:1.75rem;padding-right:1.75rem}
+        .overview{padding-top:3rem;padding-bottom:1.5rem}
+        .overview h2,.key-changes h2{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--ink);letter-spacing:.2rem;margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+        .overview h2::after,.key-changes h2::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bronze),transparent)}
+        .overview p{font-family:var(--serif);font-size:1.02rem;line-height:2.05;color:var(--ink-soft);text-indent:2em}
+        .overview p::first-letter{color:var(--terra);font-size:1.5em;font-weight:700}
+        .key-changes{padding-bottom:2rem}
+        .key-changes ul{list-style:none;counter-reset:k}
+        .key-changes li{counter-increment:k;position:relative;padding:1rem 0 1rem 3.2rem;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--ink-soft)}
+        .key-changes li::before{content:counter(k,decimal-leading-zero);position:absolute;left:0;top:.85rem;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--amber);font-style:italic}
+        .key-changes .impact{margin-top:1.3rem;padding:1rem 1.2rem;background:linear-gradient(90deg,rgba(168,73,42,.08),rgba(168,73,42,0));border-left:3px solid var(--terra);font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1rem}
+        .risk-follow{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;padding-bottom:1rem}
+        .risk-follow .box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.4rem 1.4rem 1.1rem;position:relative;box-shadow:0 1px 0 #fff inset,0 10px 30px -18px rgba(90,50,20,.35)}
+        .risk-follow .box::before{content:'';position:absolute;top:0;left:1.4rem;right:1.4rem;height:2px;background:var(--terra)}
+        .risk-follow .box.follow::before{background:var(--bronze)}
+        .risk-follow .box h3{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:.12rem;margin-bottom:.7rem;color:var(--ink)}
+        .risk-follow .box ul{list-style:none}
+        .risk-follow .box li{position:relative;padding:.45rem 0 .45rem 1.1rem;font-size:.88rem;line-height:1.75;color:var(--ink-soft)}
+        .risk-follow .box li::before{content:'';position:absolute;left:0;top:1.05rem;width:5px;height:5px;transform:rotate(45deg);background:var(--terra)}
+        .risk-follow .box.follow li::before{background:var(--bronze)}
+        .content{padding-bottom:2.5rem}
+        .section-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:3.2rem 0 .3rem;color:var(--amber);font-size:1rem}
+        .section-divider::before,.section-divider::after{content:'';width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--bronze))}
+        .section-divider::after{transform:scaleX(-1)}
+        .section-title{font-family:var(--serif);text-align:center;font-size:1.55rem;font-weight:600;letter-spacing:.35rem;color:var(--ink);margin-bottom:1.6rem}
+        .section-title .count{font-family:var(--sans);font-size:.75rem;letter-spacing:.05rem;font-weight:400;color:var(--muted);margin-left:.4rem;padding:.1rem .55rem;border:1px solid var(--line);border-radius:999px;vertical-align:middle}
+        .news-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.6rem 1.7rem 1.3rem;margin-bottom:1.2rem;box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(90,50,20,.45);transition:transform .2s,box-shadow .2s}
+        .news-item:hover{transform:translateY(-2px);box-shadow:0 18px 40px -22px rgba(90,50,20,.55)}
+        .tags-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.8rem}
+        .tags-row span{display:inline-block;padding:.12rem .65rem;border-radius:2px;color:#fff;font-size:.7rem;letter-spacing:.08rem;font-weight:500}
+        .tags-row .cat-tag{background:transparent!important;color:var(--bronze);border:1px solid var(--gold)}
+        .news-title{font-family:var(--serif);font-size:1.2rem;font-weight:700;line-height:1.55;color:var(--ink);margin-bottom:.7rem}
+        .news-summary{font-size:.93rem;line-height:1.9;color:var(--ink-soft);margin-bottom:.9rem}
+        .insight,.biz-impact{font-size:.87rem;line-height:1.8;padding:.65rem .95rem;margin-bottom:.5rem;border-radius:2px}
+        .insight{background:#f6ead8;border-left:2px solid var(--amber);color:#5e3d1c}
+        .biz-impact{background:#f3e0d6;border-left:2px solid var(--terra);color:#6a2d18}
+        .insight strong,.biz-impact strong{font-family:var(--serif)}
+        .news-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.78rem;color:var(--muted);letter-spacing:.03rem}
+        .news-meta a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(168,73,42,.3)}
+        .news-meta a:hover{border-bottom-color:var(--terra)}
+        .footer{max-width:820px;margin:1rem auto 0;padding:2.4rem 1.5rem 3rem;text-align:center;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);letter-spacing:.05rem}
+        .footer b{font-family:var(--serif);color:var(--terra)!important}
+        @media (max-width:768px){
+          .hero{padding:3.2rem 1.2rem 2.6rem}.hero-title{font-size:2.2rem;letter-spacing:.7rem;padding-left:.7rem}
+          .hero-theme{font-size:1.05rem}.hero-meta{gap:.7rem;font-size:.78rem}
+          .overview,.key-changes,.content,.risk-follow{padding-left:1.1rem;padding-right:1.1rem}
+          .risk-follow{grid-template-columns:1fr}.news-item{padding:1.25rem 1.15rem 1rem}
+          .section-title{font-size:1.3rem;letter-spacing:.2rem}.section-divider::before,.section-divider::after{width:50px}
+          .key-changes li{padding-left:2.6rem}.overview p{font-size:.98rem}}
+    </style>
+</head>
+<body>
+
+<!-- 顶部区 -->
+<div class="hero">
+    <div class="hero-title">潮 <b>向</b></div>
+    <div class="hero-subtitle">建材家居行业日报</div>
+    <div class="hero-theme">定制交付争议与渠道“青黄不接”凸显信任和流量入口之变，卖场平台启动家居换新；艺术涂料竞争转向体系与设计师落地能力，旧墙翻新与改色焕新强调基层判断和工序标准化。</div>
+    <div class="hero-meta">
+        <span>2026-12-15 星期二</span>
+        <span class="sep"></span>
+        <span>8 条事件</span>
+        <span class="sep"></span>
+        <span>本次识别 8 个状态库新增事件</span>
+    </div>
+    <a class="hero-link" href="https://christopherx911225.github.io/chaowxiang-daily/" target="_blank">查看历史日报 →</a>
+</div>
+
+<!-- 今日概览 -->
+<div class="overview">
+    <h2>◆ 今日概览</h2>
+    <p>政策与标准端，12月13日至15日公开渠道未见新的涂料有害物质限量或家居以旧换新细则。企业端，定制一侧，南方日报12月14日报道欧派全屋定制“多层板”变“颗粒板”争议，门店承认下单环节工作失误；艾肯家电网同日观察定制渠道“青黄不接”，卖场大店收缩，整装店中店与社区局改店成为新方向。焕新一侧，富森美联合超60家品牌启动家居换新业务并发布服务标准；安彩提出全屋改色翻新覆盖墙面、厨卫瓷砖等15大场景；慧正资讯梳理起皮翻新的分层判断与作业卡。涂料一侧，慧正资讯评论艺术涂料竞争从单点产品转向体系，并介绍雷克瑟思以样板留档和基层勘查承接设计师作品。同时，湖南装企金煌以闭口合同和验收否决机制承诺零增项。</p>
+</div>
+
+<!-- 关键变化 -->
+<div class="key-changes">
+    <h2>◆ 关键变化</h2>
+    <ul>
+        <li>欧派“多层板”变“颗粒板”争议中合同套餐名与板件标注不一致，导致定制交付的信任风险集中在合同、报价与下单之间的信息断点，意味着基材与配置需要在各环节用同一名称写清并可核对。</li>
+<li>定制渠道从卖场等客转向装企店中店与社区局改店，导致流量入口和议价权向装企、社区转移，意味着涂料与定制的配套能力要围绕装企和存量局改的交付标准来组织。</li>
+<li>艺术涂料竞争转向体系与设计师落地能力，旧墙翻新强调分层判断基层和作业卡，导致墙面效果能否稳定复制取决于工序、样板与验收是否标准化，意味着艺术墙面与墙面焕新都要把施工体系写成可培训、可验收的内容。</li>
+
+    </ul>
+    <p class="impact">影响判断：对行业整体偏中性。存量焕新与服务标准化方向延续，但定制交付争议、渠道断档和局改单店盈利仍待观察，企业稿件中的场景数量与合作年限需与实际交付分开看。</p>
+</div>
+
+<!-- 风险与后续 -->
+<div class="risk-follow">
+    <div class="box risk">
+        <h3>⚠ 风险与不确定性</h3>
+        <ul><li>消费信任风险：定制“货不对板”争议显示合同、报价单与工厂下单之间的信息不一致会被放大为品牌信任问题，责任认定与赔偿仍在协商中。</li>
+<li>渠道转型不确定：整装店中店压缩定制品牌议价空间，社区局改店客单价低、服务链条重，单店盈利模型尚未被验证；相关数据来自媒体整理的上市公司披露。</li>
+</ul>
+    </div>
+    <div class="box follow">
+        <h3>👁 后续关注</h3>
+        <ul><li>跟踪欧派“多层板”变“颗粒板”争议的后续处理，以及定制行业对合同基材标注与下单复核的改进。</li>
+<li>关注定制与涂料品牌在装企店中店、社区局改店等新渠道的盈利表现和服务承接能力。</li>
+<li>关注富森美等家居卖场换新业务是否扩展到墙面、厨房等局改品类，以及换新服务标准的执行情况。</li>
+<li>关注安彩12月28日至30日厦门乡墅仿石漆与旧改翻新产业论坛的公开报道，观察改色翻新与经销商陪跑模式的落地。</li>
+</ul>
+    </div>
+</div>
+
+<!-- 四大新闻板块 -->
+<div class="content">
+        <div class="section-divider">★</div>
+        <h2 class="section-title">今日头条 <span class="count">2条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">定制交付</span>
+            </div>
+            <h3 class="news-title">全屋定制“多层板”变“颗粒板”：欧派门店称工作失误，合同套餐名与板件标注不一致引发争议</h3>
+            <p class="news-summary">12月14日，南方日报报道，广州市民魏先生反映，其9月与欧派签订的全屋定制合同总金额43442.51元，合同及设计图纸约定为多层板套餐，10月31日到货后发现柜身均为颗粒板，板件标签为“净醛抗菌爱芯板”。他称门店前后说法多次变化。涉事门店店长承认设计师下单时使用系统“一键替换”功能更换柜身板、未检查仔细，属工作失误，并称颗粒板与多层板同价；魏先生则称补价表格中两者存在差价。截至发稿，双方未就赔偿达成一致。</p>
+            <div class="insight"><strong>💡 洞察：</strong>定制的信任风险往往不在材料本身，而在合同、报价单、设计图与工厂下单之间的信息断点。品牌自有板材名称让消费者难以对应基材类型，下单环节的系统替换又缺少复核，交付结果一旦偏离约定，解释成本会迅速放大为品牌信任成本。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚美学定制以工厂成品出货为主线。可把基材类型、饰面与环保等级在合同、报价单和图纸中用同一名称写清，并在下单与出厂前做一致性核对，让“所见即所约”成为可核对的交付承诺。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://www.sina.cn/news/detail/5376087297364664.html" target="_blank">南方日报</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">渠道变革</span>
+            </div>
+            <h3 class="news-title">艾肯家电网观察定制家居渠道“青黄不接”：卖场大店收缩，整装店中店与社区局改店成为新方向</h3>
+            <p class="news-summary">12月14日，艾肯家电网发文称，今年前三季度9家上市定制家居企业合计营收约233亿元、净利润约1.9亿元，欧派前三季度净关630家门店。文章认为，传统卖场等客上门的渠道依赖新房交付带来的客流，二手房交易占比上升后，旧渠道正在失效，新渠道尚未成形。新方向包括整装店中店和社区店：志邦前三季度整装店中店增加306家，但归母净利润亏损1.94亿元；欧派青岚小筑社区局改店已突破270家，但局改客单价低、服务链条重，单店盈利模型尚未被验证。</p>
+            <div class="insight"><strong>💡 洞察：</strong>定制渠道的变化本质是流量入口从卖场转向装企和社区。装企掌握设计主导权，定制品牌进入店中店后更接近产品供应方，议价空间被压缩；社区局改贴近存量需求，但小单、重服务的盈利模型仍需时间验证。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚涂料的渠道重点之一是装企大客户与设计师合作，焕新家面向存量房局部改造。与装企合作宜把材料、施工与交付标准写成可核对的配套方案，而不只是供货；社区与局改渠道先验证单店盈利和服务承接，再考虑复制。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkeasuc1746397.shtml" target="_blank">艾肯家电网</a></span>
+            </div>
+        </div>
+        <div class="section-divider">♥</div>
+        <h2 class="section-title">行业脉搏 <span class="count">3条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">设计师渠道</span>
+            </div>
+            <h3 class="news-title">雷克瑟思谈设计师合作：把设计师的模糊感受做成可触摸样板，并将配比、参数和工序留档为工艺档案</h3>
+            <p class="news-summary">12月14日，慧正资讯刊文介绍意大利艺术涂料品牌雷克瑟思与设计师的合作方式。文章称，设计师带来的常常不是现成色号，而是“偏暖一点、肌理再柔一些”的感受，品牌创样基地将其转化为样板，并在确认后记录配比、参数和工序。项目启动前先勘查基层、制定方案，施工中由总部人员驻场督导；总部负责色彩定制、工艺打样、配套施工和落地指导，终端门店用真实样板让客户判断效果。文章称九成经销商与品牌合作超过十年。</p>
+            <div class="insight"><strong>💡 洞察：</strong>设计师选材时关心的不是品牌名气，而是图纸能否稳定变成墙面。艺术涂料依赖手工，打样、调色、施工和收口任一环节偏差都会削弱设计意图，因此样板留档、基层勘查和现场督导成为设计师渠道的核心能力。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>设计师合作是蓝天豚涂料的渠道路线之一，长沙与南宁已有案例。可把艺术墙面的样板确认、工艺留档和基层勘查整理成面向设计师的协作流程，让设计意图、样板与完工效果可对照，增强设计师持续推荐的理由。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://www.hzeyun.com/detail/2623869" target="_blank">慧正资讯</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">家居卖场</span>
+            </div>
+            <h3 class="news-title">富森美启动家居换新业务：联合超60家卫浴、床垫品牌，发布《富森美换新服务标准1.0》</h3>
+            <p class="news-summary">12月14日，乐居财经报道，12月12日富森美“破局存量房——富森美‘家居换新业务’”发布会在富森美成华商场举行。富森美联合场内超60家卫浴、床垫头部品牌启动家居换新业务，同步发布《富森美换新服务标准1.0》，上线“富森美换新”小程序。首发床垫、卫浴两大高频换新品类，服务标准覆盖产品、交付与售后全链路；首批参与品牌获颁带唯一编号的“富森美换新服务推荐品牌”识别牌，消费者可通过编号在小程序查询核验门店服务资质。</p>
+            <div class="insight"><strong>💡 洞察：</strong>家居卖场开始把存量房换新当作平台业务，用统一服务标准和可查询的资质编号，把分散的换新需求组织成服务产品。卖场的角色从出租铺位转向整合品牌与服务，换新竞争因此多了一个平台化入口。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>涂装装焕新家聚焦墙面、厨房、厨卫轻改和收纳。可关注卖场类平台后续是否把墙面、厨房等局改纳入换新品类，以及其对服务标准、资质核验的要求，为局部焕新的服务说明和验收口径提供参照。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-12</span>
+                <span class="sources"><a href="https://www.lejucaijing.com/news-7538134482202326254.html" target="_blank">乐居财经</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">湖南装企</span>
+            </div>
+            <h3 class="news-title">金煌跨年大促以“闭口合同+十项闭环否决”承诺零增项，室内空气指标不合格等情形一票否决</h3>
+            <p class="news-summary">12月14日，红网家居频道报道，金煌家装在跨年大促中以“闭口合同+十项闭环否决”的制度组合落实“零增项”。闭口合同在签约时列明全部项目与单价，除业主主动变更外不产生新增费用；开工前24小时由成控部复核预算，复核不通过则系统锁定开工权限。“十项闭环否决”验收机制中，室内空气指标不合格、适老适幼预埋缺失等情形一票否决，并配套30项违规必拆红线。报道称金煌施工队伍为自有产业工人。</p>
+            <div class="insight"><strong>💡 洞察：</strong>家装消费的信任竞争正在从价格转向合同与验收机制。预算、增项和空气质量被写成可执行的条款，说明业主更看重结果能否被核对，装企也借此把交付标准前置到签约和开工之前。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>金煌是蓝天豚定制与涂料的生态伙伴。其把空气指标写进验收否决项，与蓝天豚健康人居材料的方向一致；可为装企配套提供参考，把材料环保资料、施工节点与验收要求对齐，便于装企向业主说明。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://jj.rednet.cn/content/646056/58/16567723.html" target="_blank">红网</a></span>
+            </div>
+        </div>
+        <div class="section-divider">⚡</div>
+        <h2 class="section-title">趋势与信号 <span class="count">3条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">艺术涂料体系</span>
+            </div>
+            <h3 class="news-title">慧正资讯评论：艺术涂料竞争从单点产品转向体系，产品矩阵、工具配套、施工标准与售后缺一不可</h3>
+            <p class="news-summary">12月14日，慧正资讯刊发评论《艺术涂料行业的下一个竞争点是体系》。文章认为，艺术涂料的配方与工艺已相当透明，质感和色卡趋同后，单靠材料本身难以拉开差距；终端客户和工程方更希望“要这种质感，你给我做出来”。文章把体系化竞争概括为四层：覆盖不同质感与功能的产品矩阵、按质感成系列的工具配套、可培训的施工标准，以及快速响应的售后支持，并判断具备体系能力的源头厂家会更强，贴牌贸易空间会被压缩。</p>
+            <div class="insight"><strong>💡 洞察：</strong>艺术涂料的价值正在从“一桶料”转向“一整套落地能力”。产品同质化后，效果能否稳定复制取决于工具、工序、培训和售后是否配套，施工师傅也从凭经验作业转向按体系执行。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚涂料以内墙及艺术墙面为主，产品组合强调艺术效果、功能保护、健康材料与施工标准。可对照产品、工具、工序、培训和售后几个环节，梳理艺术墙面施工体系中可写清、可培训、可验收的部分。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://www.hzeyun.com/detail/2623852" target="_blank">慧正资讯</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">存量焕新</span>
+            </div>
+            <h3 class="news-title">安彩提出“不追求规模，只走创新之路”：全屋改色翻新覆盖墙面、厨卫瓷砖等15大场景，并配套经销商获客陪跑</h3>
+            <p class="news-summary">12月14日，中外涂料网刊发安彩品牌介绍，预告12月28日至30日在厦门举办“别墅焕新 旧改启势”2027乡墅仿石漆与旧改翻新产业论坛暨新品发布会。文章称，安彩全屋改色翻新覆盖墙面、家具、金属、厨卫瓷砖、外墙、艺术漆、门窗改色翻新等15大场景；线上DIY水漆包括木器、金属、瓷砖自助改色水漆。交付链条分为检测、方案、配色、施工、验收、售后六步，并推出“3天集训＋21天陪跑”的线上获客陪跑模式。</p>
+            <div class="insight"><strong>💡 洞察：</strong>存量翻新需求分散在一栋房子的多个部位，涂料企业开始用多场景改色和一站式交付降低业主对接成本。瓷砖、家具、门窗改色与墙面翻新被放进同一套方案，局改的产品边界因此被拓宽。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>涂装装焕新家的厨卫轻改包含瓷砖改色，墙面焕新是另一条线。可参考其检测、方案、配色、施工、验收、售后的流程表达，把瓷砖改色与墙面焕新的适用范围和基层要求写清；其全屋翻新口径较宽，蓝天豚仍守住局部轻改边界。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://www.27580.cn/news/210847.html" target="_blank">中外涂料网</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">旧墙翻新</span>
+            </div>
+            <h3 class="news-title">慧正资讯梳理起皮翻新批量交付：区分漆膜、腻子、基层三层原因，用作业卡统一铲除深度与各层道数</h3>
+            <p class="news-summary">12月14日，慧正资讯刊文讨论起皮翻新的批量交付。文章把起皮分为三层：漆膜起皮多因附着不良或基层受潮，腻子层起皮多因腻子强度不够或未干透就上面漆，基层起皮则与砂浆疏松、返碱、渗水有关。文章建议把铲除深度、腻子道数、底漆道数、面漆道数写成作业卡，逐户按卡验收；底漆、腻子、面漆宜用同一体系，验收按户抽检阴角、门套、踢脚线上沿和开关面板四周，返工责任按基层、材料、工序分开记录。</p>
+            <div class="insight"><strong>💡 洞察：</strong>旧墙翻新的返工多源于基层判断不准和班组工序不一。把基层问题分层、把工序写卡、把材料成套，是把翻新从个人经验变成可复制交付的具体做法，也便于事后划分责任。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>涂装装焕新家的墙面焕新同样需要先判断基层再施工。可把起皮、空鼓、返碱等情况的判断和对应处理深度写入局改服务说明，用作业记录和验收节点让业主看清施工过程，减少完工后的争议。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-14</span>
+                <span class="sources"><a href="https://www.hzeyun.com/detail/2623901" target="_blank">慧正资讯</a></span>
+            </div>
+        </div>
+
+</div>
+
+<!-- 页脚 -->
+<div class="footer">
+    <p>数据来源：中国建筑材料流通协会、中国建筑材料联合会、新华网、财经媒体等</p>
+    <p style="margin-top:0.5rem">由 <b style="color:var(--gold)">「潮向」情报系统</b> 自动生成</p>
+</div>
+
+</body>
+</html>
