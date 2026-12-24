@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="theme-color" content="#4a2415">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>潮向 | 建材家居行业日报 | 2026-12-25</title>
+    <style>
+        :root{--ink:#2b1d14;--ink-soft:#5a4636;--muted:#8a7461;--paper:#f7f1e6;--paper-2:#efe5d3;--card:#fffaf2;--terra:#a8492a;--amber:#c27a2c;--bronze:#9c7a4a;--gold:#c9a063;--line:#e3d5bd;
+        --serif:'Songti SC','STSong','Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC','Source Han Serif CN',SimSun,serif;
+        --sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{background:var(--paper)}
+        body{font-family:var(--sans);color:var(--ink);line-height:1.85;background:var(--paper);
+          background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1px),radial-gradient(rgba(120,80,40,.035) 1px,transparent 1px),linear-gradient(180deg,#f9f4ea,#f3eadb);
+          background-size:3px 3px,7px 7px,100% 100%;background-position:0 0,2px 3px,0 0;-webkit-font-smoothing:antialiased}
+        a{color:var(--terra)}
+        .hero{position:relative;overflow:hidden;text-align:center;color:#f8ecd9;padding:4.2rem 1.5rem 3rem;
+          background:radial-gradient(120% 90% at 50% 0%,#7a3a20 0%,#4a2415 55%,#2e170d 100%)}
+        .hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(255,220,170,.035) 0 1px,transparent 1px 6px);pointer-events:none}
+        .hero::after{content:'';position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);width:min(680px,86%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+        .hero-title{font-family:var(--serif);font-size:2.9rem;font-weight:600;letter-spacing:1.1rem;padding-left:1.1rem;position:relative;color:#f6e7cf}
+        .hero-title b{color:var(--gold);font-weight:700}
+        .hero-subtitle{position:relative;font-size:.82rem;letter-spacing:.5rem;padding-left:.5rem;color:#d9bf98;margin:.4rem 0 1.6rem}
+        .hero-subtitle::before,.hero-subtitle::after{content:'—';margin:0 .8rem;color:var(--gold);opacity:.7}
+        .hero-theme{position:relative;font-family:var(--serif);font-size:1.22rem;line-height:1.75;max-width:680px;margin:0 auto 1.6rem;color:#fbefdc}
+        .hero-meta{position:relative;display:flex;justify-content:center;align-items:center;gap:1.1rem;flex-wrap:wrap;font-size:.85rem;color:#e2c9a4;letter-spacing:.05rem}
+        .hero-meta .sep{width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+        .hero-link{position:relative;display:inline-block;margin-top:1.3rem;padding:.35rem 1.1rem;border:1px solid rgba(201,160,99,.6);border-radius:999px;color:var(--gold);text-decoration:none;font-size:.82rem;letter-spacing:.1rem}
+        .hero-link:hover{background:rgba(201,160,99,.12)}
+        .overview,.key-changes,.content,.risk-follow{max-width:820px;margin:0 auto;padding-left:1.75rem;padding-right:1.75rem}
+        .overview{padding-top:3rem;padding-bottom:1.5rem}
+        .overview h2,.key-changes h2{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--ink);letter-spacing:.2rem;margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+        .overview h2::after,.key-changes h2::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bronze),transparent)}
+        .overview p{font-family:var(--serif);font-size:1.02rem;line-height:2.05;color:var(--ink-soft);text-indent:2em}
+        .overview p::first-letter{color:var(--terra);font-size:1.5em;font-weight:700}
+        .key-changes{padding-bottom:2rem}
+        .key-changes ul{list-style:none;counter-reset:k}
+        .key-changes li{counter-increment:k;position:relative;padding:1rem 0 1rem 3.2rem;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--ink-soft)}
+        .key-changes li::before{content:counter(k,decimal-leading-zero);position:absolute;left:0;top:.85rem;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--amber);font-style:italic}
+        .key-changes .impact{margin-top:1.3rem;padding:1rem 1.2rem;background:linear-gradient(90deg,rgba(168,73,42,.08),rgba(168,73,42,0));border-left:3px solid var(--terra);font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1rem}
+        .risk-follow{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;padding-bottom:1rem}
+        .risk-follow .box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.4rem 1.4rem 1.1rem;position:relative;box-shadow:0 1px 0 #fff inset,0 10px 30px -18px rgba(90,50,20,.35)}
+        .risk-follow .box::before{content:'';position:absolute;top:0;left:1.4rem;right:1.4rem;height:2px;background:var(--terra)}
+        .risk-follow .box.follow::before{background:var(--bronze)}
+        .risk-follow .box h3{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:.12rem;margin-bottom:.7rem;color:var(--ink)}
+        .risk-follow .box ul{list-style:none}
+        .risk-follow .box li{position:relative;padding:.45rem 0 .45rem 1.1rem;font-size:.88rem;line-height:1.75;color:var(--ink-soft)}
+        .risk-follow .box li::before{content:'';position:absolute;left:0;top:1.05rem;width:5px;height:5px;transform:rotate(45deg);background:var(--terra)}
+        .risk-follow .box.follow li::before{background:var(--bronze)}
+        .content{padding-bottom:2.5rem}
+        .section-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:3.2rem 0 .3rem;color:var(--amber);font-size:1rem}
+        .section-divider::before,.section-divider::after{content:'';width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--bronze))}
+        .section-divider::after{transform:scaleX(-1)}
+        .section-title{font-family:var(--serif);text-align:center;font-size:1.55rem;font-weight:600;letter-spacing:.35rem;color:var(--ink);margin-bottom:1.6rem}
+        .section-title .count{font-family:var(--sans);font-size:.75rem;letter-spacing:.05rem;font-weight:400;color:var(--muted);margin-left:.4rem;padding:.1rem .55rem;border:1px solid var(--line);border-radius:999px;vertical-align:middle}
+        .news-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.6rem 1.7rem 1.3rem;margin-bottom:1.2rem;box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(90,50,20,.45);transition:transform .2s,box-shadow .2s}
+        .news-item:hover{transform:translateY(-2px);box-shadow:0 18px 40px -22px rgba(90,50,20,.55)}
+        .tags-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.8rem}
+        .tags-row span{display:inline-block;padding:.12rem .65rem;border-radius:2px;color:#fff;font-size:.7rem;letter-spacing:.08rem;font-weight:500}
+        .tags-row .cat-tag{background:transparent!important;color:var(--bronze);border:1px solid var(--gold)}
+        .news-title{font-family:var(--serif);font-size:1.2rem;font-weight:700;line-height:1.55;color:var(--ink);margin-bottom:.7rem}
+        .news-summary{font-size:.93rem;line-height:1.9;color:var(--ink-soft);margin-bottom:.9rem}
+        .insight,.biz-impact{font-size:.87rem;line-height:1.8;padding:.65rem .95rem;margin-bottom:.5rem;border-radius:2px}
+        .insight{background:#f6ead8;border-left:2px solid var(--amber);color:#5e3d1c}
+        .biz-impact{background:#f3e0d6;border-left:2px solid var(--terra);color:#6a2d18}
+        .insight strong,.biz-impact strong{font-family:var(--serif)}
+        .news-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.78rem;color:var(--muted);letter-spacing:.03rem}
+        .news-meta a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(168,73,42,.3)}
+        .news-meta a:hover{border-bottom-color:var(--terra)}
+        .footer{max-width:820px;margin:1rem auto 0;padding:2.4rem 1.5rem 3rem;text-align:center;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);letter-spacing:.05rem}
+        .footer b{font-family:var(--serif);color:var(--terra)!important}
+        @media (max-width:768px){
+          .hero{padding:3.2rem 1.2rem 2.6rem}.hero-title{font-size:2.2rem;letter-spacing:.7rem;padding-left:.7rem}
+          .hero-theme{font-size:1.05rem}.hero-meta{gap:.7rem;font-size:.78rem}
+          .overview,.key-changes,.content,.risk-follow{padding-left:1.1rem;padding-right:1.1rem}
+          .risk-follow{grid-template-columns:1fr}.news-item{padding:1.25rem 1.15rem 1rem}
+          .section-title{font-size:1.3rem;letter-spacing:.2rem}.section-divider::before,.section-divider::after{width:50px}
+          .key-changes li{padding-left:2.6rem}.overview p{font-size:.98rem}}
+    </style>
+</head>
+<body>
+
+<!-- 顶部区 -->
+<div class="hero">
+    <div class="hero-title">潮 <b>向</b></div>
+    <div class="hero-subtitle">建材家居行业日报</div>
+    <div class="hero-theme">湖南艺术涂料企业强调中高端与施工培训；广州定制家居展发布“定制 + 健康人居”；金煌完成适老化卫生间改造，商务部称明年优化以旧换新。</div>
+    <div class="hero-meta">
+        <span>2026-12-25 星期五</span>
+        <span class="sep"></span>
+        <span>8 条事件</span>
+        <span class="sep"></span>
+        <span>本次识别 8 个状态库新增事件</span>
+    </div>
+    <a class="hero-link" href="https://christopherx911225.github.io/chaowxiang-daily/" target="_blank">查看历史日报 →</a>
+</div>
+
+<!-- 今日概览 -->
+<div class="overview">
+    <h2>◆ 今日概览</h2>
+    <p>涂料方面，中外涂料网12月24日专访湖南诺莱斯克新材料总经理胡亮，提出艺术涂料不宜向下卷价格，应以产品深挖、施工培训和品牌化经销支撑中高端定位。定制方面，万叶千家同日报道广州定制家居展发布2027年度主题“定制 + 健康人居”，并把出海与旧改列为重点；志邦家居公告清远基地提前结项，国内剩余扩产预算不再继续投入。湖南本地，红网12月24日报道金煌装饰完成一户卫生间无障碍改造，并报道丽尔曼顿将公共区域防护纳入家装施工管理。健康材料方面，云峰莫干山两款板材获得孕婴居所产品评价证书。政策方面，新华网报道商务部表示明年将进一步优化消费品以旧换新实施机制，但未公布家装细则。</p>
+</div>
+
+<!-- 关键变化 -->
+<div class="key-changes">
+    <h2>◆ 关键变化</h2>
+    <ul>
+        <li>湖南诺莱斯克提出艺术涂料不宜向下卷价格，并以产品深挖、施工培训和经销商团队化支撑中高端，导致艺术涂料竞争继续从价格转向产品性能、施工能力和渠道组织，意味着高端墙面的专业交付正在成为区别于流通型产品的比较点。</li>
+<li>广州定制家居展把2027年主题定为“定制 + 健康人居”，并同时讨论旧改与出海，导致定制竞争的议题从款式扩展到健康、空间体验和存量改善，意味着定制品牌需要把健康材料说明和局部改造场景讲清楚，同时区分整装旧改与局改。</li>
+<li>金煌装饰完成卫生间无障碍改造，丽尔曼顿把公共区域防护纳入施工管理，志邦则因国内需求走弱停止继续投入剩余扩产预算，导致存量改善、现场施工管理和产能约束同时出现，意味着经营上更应看交付质量和现金约束，而不是扩大承接范围。</li>
+
+    </ul>
+    <p class="impact">影响判断：对行业整体偏中性。本期以湖南艺术涂料访谈、定制展会主题、长沙装企与伙伴动态、板材健康评价和以旧换新表态为主，没有新的湖南、广西家装补贴细则。中高端墙面的施工与渠道组织、定制健康表达和存量局部改善仍是主线，企业访谈和认证传播中的性能表述仍需按原始凭证核对。</p>
+</div>
+
+<!-- 风险与后续 -->
+<div class="risk-follow">
+    <div class="box risk">
+        <h3>⚠ 风险与不确定性</h3>
+        <ul><li>信息口径风险：诺莱斯克关于微水泥性能、云峰莫干山孕婴评价、金煌适老化改造户数，主要来自企业访谈或传播稿，未经独立核实，不宜直接当作可对外引用的性能或规模结论。</li>
+<li>范围外推风险：广州定制家居展把存量方向写成整装旧改，不等于局部焕新政策；商务部以旧换新表态未点名家装；志邦海外布局也不改变蓝天豚2027年外贸不扩投入的安排。</li>
+</ul>
+    </div>
+    <div class="box follow">
+        <h3>👁 后续关注</h3>
+        <ul><li>跟踪湖南艺术涂料品牌在中高端定位、施工培训和经销商团队化上的后续公开做法。</li>
+<li>关注广州定制家居展“定制 + 健康人居”主题在2027年3月展会中的具体展区和旧改安排。</li>
+<li>关注长沙装企在施工防护、成品保护和适老化局部改造上的后续公开信息。</li>
+<li>关注2027年以旧换新实施机制是否覆盖家居建材或局部改造，以及湖南、广西的执行口径。</li>
+</ul>
+    </div>
+</div>
+
+<!-- 四大新闻板块 -->
+<div class="content">
+        <div class="section-divider">★</div>
+        <h2 class="section-title">今日头条 <span class="count">2条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">湖南艺术涂料与中高端定位</span>
+            </div>
+            <h3 class="news-title">中外涂料网12月24日专访湖南诺莱斯克新材料总经理胡亮：提出艺术涂料“往下卷价格是一条死路”，主张以产品深挖、施工培训和品牌化经销支撑中高端定位</h3>
+            <p class="news-summary">12月24日，中外涂料网刊发对湖南诺莱斯克新材料科技有限公司总经理胡亮的专访。胡亮认为，面对涌入艺术漆赛道的玩家，部分品牌选择降价，而价格战拼的是成本、规模和供应链。他称综合型大厂难以覆盖真正的中高端，并以“无机微石英”说明同品类产品仍可在性能上拉开差距。公司最早以专业培训起家，目前有六年以上技术师傅4人，并要求经销商从夫妻店走向公司化、团队化。</p>
+            <div class="insight"><strong>💡 洞察：</strong>长沙艺术涂料竞争正在分化：一端是流通化、低价化，一端是把产品性能、施工能力和渠道组织绑在一起的中高端路线。施工培训和经销商团队化，说明高端墙面的交付不只取决于材料本身。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚涂料以内墙和艺术墙面为主，定位中高端健康人居材料。可把产品性能、施工标准和经销商服务能力放在同一套专业表达里，避免用低价去对标流通型艺术漆，也不把单一功能卖点写成公司故事。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://www.27580.cn/leader/211726.html" target="_blank">中外涂料网</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">定制家居与健康人居</span>
+            </div>
+            <h3 class="news-title">万叶千家12月24日报道广州定制家居展发布2027年度主题“定制 + 健康人居”：健康要求突破板材环保单一指标，并锚定出海与旧改；存量侧提出围绕整装供应链和旧改市场搭建五级旧改业务体系</h3>
+            <p class="news-summary">12月24日，广州定制家居展2027年度主题战略发布会在广州举行，公布年度主题为“定制 + 健康人居”，并确立出海、整装旧改两大方向。报道称，健康人居不再只看板材环保单一指标，还覆盖空间安全、智慧体验和情绪价值；2027年3月展会将设置健康长寿主题展区。存量方面，展会提出围绕整装供应链、旧改市场搭建五级旧改业务体系。出海板块计划打造“全球定制家居合作周”。</p>
+            <div class="insight"><strong>💡 洞察：</strong>定制行业的年度议题把健康人居、存量旧改和出海放在一起，说明成品定制的比较点正在从板材和款式，扩展到居住健康、空间体验和旧房改善场景。展会同时使用“整装旧改”，需要与局部改造区分看待。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚定制定位人居美学定制，并以健康材料统领表达。可关注“定制 + 健康人居”如何落到板材、饰面和空间配套，同时把旧改机会收在墙面、厨房、厨卫轻改和收纳四条线，不跟随无边界整装。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://www.homelifestyle.cn/thread-1377553-1-1.html" target="_blank">万叶千家</a></span>
+            </div>
+        </div>
+        <div class="section-divider">♥</div>
+        <h2 class="section-title">行业脉搏 <span class="count">3条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">金煌生态与适老化局改</span>
+            </div>
+            <h3 class="news-title">红网12月24日报道金煌装饰为“湖南好人”刘露完成卫生间无障碍改造：两次上门踏勘、一周施工，调换洁具位置并加固防滑、校准高度</h3>
+            <p class="news-summary">12月24日，红网报道，曾获评“湖南好人”的51岁残障人士刘露家中卫生间无障碍改造竣工。金煌装饰两次上门踏勘，按其一侧右手可灵活活动的情况定制方案，施工中敲除原有地砖、重新布设下水管道，将马桶与洗手池调换到适配右手操作的一侧，并对地面做防滑加固、校准洁具高度，一周后交付。报道还称，金煌连续8年推进困难老人家庭适老化改造，惠及超1200户。</p>
+            <div class="insight"><strong>💡 洞察：</strong>适老和无障碍改造把定制、洁具位置、防滑和现场踏勘绑在一起，需求来自具体使用习惯，而不是整屋翻新。此类项目常伴随局部管线调整，和只做饰面更新的轻改不是同一交付范围。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>金煌是蓝天豚的生态伙伴。这条公益改造说明湖南存量住宅里存在按使用习惯做卫生间改善的需求。焕新家厨卫轻改可关注瓷砖改色和柜体改善，不把需要大规模水电重排的改造当作默认承接范围。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://jj.rednet.cn/content/646056/68/16603482.html" target="_blank">红网</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">长沙装企施工与成品保护</span>
+            </div>
+            <h3 class="news-title">红网12月24日报道丽尔曼顿将电梯间、公共过道等公共区域防护纳入家装施工管理：背景是湖南省住宅室内装饰装修安全管理通知已于12月1日施行</h3>
+            <p class="news-summary">12月24日，红网报道，丽尔曼顿在长沙住宅装修项目中，将电梯间、公共过道等区域的防护纳入施工管理，并结合材料搬运和多工种交叉作业，对入户门、室内墙地面及已安装柜体采取保护措施。报道提到，12月1日起湖南省住房和城乡建设厅印发的《关于进一步加强城市住宅室内装饰装修安全管理的通知》正式施行，要求装饰装修企业加强施工现场安全管理，保障相邻房屋及周边财产安全。</p>
+            <div class="insight"><strong>💡 洞察：</strong>住宅装修的交付风险不只在户内效果，也包括搬运路线上的公共区域和交叉作业中的成品保护。湖南装修安全管理要求落地后，装企开始把防护、现场秩序和成品保护写成可检查的施工管理内容。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚涂料和定制都依赖现场交付。面向长沙装企和经销商时，可把墙面、柜体进场后的成品保护和交叉作业顺序纳入施工配合说明，减少后道工序损伤已完成饰面。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://jj.rednet.cn/content/646056/68/16605009.html" target="_blank">红网</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">定制产能与经营收缩</span>
+            </div>
+            <h3 class="news-title">万叶千家12月24日报道志邦家居公告：清远智能生产基地提前结项，累计投入5.49亿元；因国内定制业务下滑、现有产能可满足需求，剩余预算不再继续投入，并计划自筹2亿元布局泰国基地</h3>
+            <p class="news-summary">12月24日，万叶千家报道，志邦家居12月23日公告，可转债募投清远智能生产基地一二期项目提前结项，累计投入5.49亿元，募集资金已全部用完。公告称受国内定制家居行业下行、零售和大宗业务下滑影响，现有国内产能已可满足业务需求，为规避产能闲置，剩余预算不再继续投入。公司前三季度由盈转亏，海外业务逆势增长15.56%，并计划自筹2亿元布局泰国基地，尚待审批备案。</p>
+            <div class="insight"><strong>💡 洞察：</strong>头部定制企业在国内需求走弱时选择停止继续扩产，同时把新增制造布局放到海外。产能决策开始服从订单和利用率，而不是按原募投计划继续投入。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚经营以利润优先、现金为约束，定制增长要先验证再复制。志邦收缩国内新增产能，提示成品定制不宜用扩产或扩店替代订单质量；外贸方面，2027年仍按自负盈亏、不扩队伍与花销掌握。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-23</span>
+                <span class="sources"><a href="https://www.homelifestyle.cn/thread-1377552-1-1.html" target="_blank">万叶千家</a></span>
+            </div>
+        </div>
+        <div class="section-divider">⚡</div>
+        <h2 class="section-title">趋势与信号 <span class="count">2条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">健康板材与定制材料</span>
+            </div>
+            <h3 class="news-title">万叶千家12月24日报道云峰莫干山两款板材取得托育与孕婴居所内装饰装修产品评价证书：评价依据Q/BGFC 0001-2026，报道称甲醛释放量和TVOC 72小时释放率优于规范限值</h3>
+            <p class="news-summary">12月24日，万叶千家报道，经北京绿林认证评测，云峰莫干山浸渍胶膜纸饰面胶合板、浸渍胶膜纸饰面细木工板取得托育与孕婴居所内装饰装修产品评价证书，达到孕婴产品4h评价等级。评价依据Q/BGFC 0001-2026。报道称两款板材甲醛释放量、TVOC 72小时释放率优于规范限值。该信息来自企业传播稿，适用型号仍需按证书原文核对。</p>
+            <div class="insight"><strong>💡 洞察：</strong>定制板材的健康表达正在从笼统环保说法，转向面向敏感人群场景的第三方评价。评价是否对应具体品类、型号和检测项目，决定这类证书能否成为可核验的材料依据。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚定制以成品出货为主，健康材料是统一表达，不作无法证明的绝对环保承诺。可把板材评价证书的适用型号、检测项目和有效范围核对清楚，再用于面向注重健康的定制客户说明。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://www.homelifestyle.cn/thread-1377539-1-1.html" target="_blank">万叶千家</a></span>
+            </div>
+        </div>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">墙面色彩与设计师沟通</span>
+            </div>
+            <h3 class="news-title">慧正资讯12月24日报道佐敦涂料在北京发布2027全球色彩典藏“JOURNEYS 漫行”：以三个篇章呈现24款典藏色彩，面向中国设计师和居家色彩选择</h3>
+            <p class="news-summary">12月24日，慧正资讯报道，佐敦近日在北京发布2027年全球色彩典藏“JOURNEYS 漫行”，呈现三大色彩篇章、共24款典藏色彩。发布以“昔日回响”“悦见风土”和“岁月积淀”三个篇章展开，面向中国设计师提供空间色彩灵感，也为消费者的居家色彩选择提供参照。</p>
+            <div class="insight"><strong>💡 洞察：</strong>国际涂料品牌继续用年度色彩体系连接设计师和住宅空间表达。色彩发布本身不改变施工和交付，但它说明墙面选择越来越多地通过设计师语言和居住情绪来组织，而不只是色卡编号。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚艺术墙面需要和设计师、木作场景一起被看见。色彩趋势可作为墙面与定制配色沟通的素材，落点仍应回到艺术效果、施工标准和健康材料，而不是跟随单一流行色做宣传。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="https://www.hzeyun.com/detail/2624298.html" target="_blank">慧正资讯</a></span>
+            </div>
+        </div>
+        <div class="section-divider">⚖</div>
+        <h2 class="section-title">政策与数据 <span class="count">1条</span></h2>
+        <div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">消费刺激与以旧换新</span>
+            </div>
+            <h3 class="news-title">新华网12月24日报道商务部：今年消费品以旧换新带动相关商品销售超2.4万亿元、惠及超3亿人次，明年将会同相关部门进一步优化实施机制</h3>
+            <p class="news-summary">12月24日，新华网报道，商务部新闻发言人黄玲在当日例行新闻发布会上介绍，今年消费品以旧换新政策带动相关商品销售超2.4万亿元、惠及超3亿人次。她表示，明年商务部将会同相关部门进一步优化实施机制。发布内容提到智能产品、汽车、零售业和家政服务等方向，没有公布面向家居、家装或局部改造的具体细则。</p>
+            <div class="insight"><strong>💡 洞察：</strong>以旧换新被明确为明年继续优化的消费政策，但优化方向尚未落到家装品类。政策信号可以说明存量消费仍受关注，不能据此判断湖南、广西会新增装修或局改补贴。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>蓝天豚焕新家面向墙面、厨房、厨卫轻改和收纳。可跟踪2027年以旧换新实施机制是否覆盖家居建材或局部改造，在细则明确前，不把全国消费品以旧换新表述写成地方焕新订单依据。</div>
+            <div class="news-meta">
+                <span class="date">2026-12-24</span>
+                <span class="sources"><a href="http://www.news.cn/20261224/91c0cde21cb24fdfa70978c8cbf6cca9/c.html" target="_blank">新华网</a></span>
+            </div>
+        </div>
+
+</div>
+
+<!-- 页脚 -->
+<div class="footer">
+    <p>数据来源：中国建筑材料流通协会、中国建筑材料联合会、新华网、财经媒体等</p>
+    <p style="margin-top:0.5rem">由 <b style="color:var(--gold)">「潮向」情报系统</b> 自动生成</p>
+</div>
+
+</body>
+</html>
