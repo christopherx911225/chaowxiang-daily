@@ -3,37 +3,269 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>建材家居「潮向」日报 - 历史合集</title>
-  <style>
-    :root{--ink:#2b1d14;--soft:#5a4636;--muted:#8a7461;--terra:#a8492a;--amber:#c27a2c;--gold:#c9a063;--line:#e3d5bd;--card:#fffaf2;
-    --serif:'Songti SC','STSong','Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC',SimSun,serif}
-    *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;color:var(--ink);min-height:100vh;padding:0 0 40px;
-      background:#f7f1e6;background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1px),linear-gradient(180deg,#f9f4ea,#f3eadb);background-size:3px 3px,100% 100%}
-    header{text-align:center;color:#f6e7cf;padding:4rem 1.5rem 3rem;margin-bottom:2.5rem;position:relative;background:radial-gradient(120% 90% at 50% 0%,#7a3a20 0%,#4a2415 55%,#2e170d 100%)}
-    header::after{content:'';position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);width:min(560px,80%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-    .container{max-width:none}
-    h1{font-family:var(--serif);font-size:2.2em;letter-spacing:.3rem;font-weight:600;margin-bottom:.5rem}
-    .subtitle{color:#d9bf98;font-size:.9em;letter-spacing:.3rem}
-    .stats{display:inline-block;margin-top:1.2rem;padding:.35rem 1.2rem;border:1px solid rgba(201,160,99,.6);border-radius:999px;color:var(--gold);font-size:.85em;letter-spacing:.1rem}
-    table{width:calc(100% - 2.4rem);max-width:820px;margin:0 auto;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;box-shadow:0 14px 34px -22px rgba(90,50,20,.45)}
-    th{font-family:var(--serif);text-align:left;padding:14px 18px;color:var(--terra);font-weight:600;letter-spacing:.15rem;border-bottom:2px solid var(--terra);font-size:.95em}
-    td{padding:13px 18px;border-top:1px dashed var(--line);color:var(--soft);font-size:.93em}
-    td:first-child{font-family:var(--serif);color:var(--amber);font-style:italic}
-    tr:hover td{background:#f6ead8}
-    a{color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:600}
-    a:hover{color:var(--terra)}
-    footer{text-align:center;margin-top:2.5rem;color:var(--muted);font-size:.82em}
-    .updated{margin-top:6px}
-    @media(max-width:600px){h1{font-size:1.6em;letter-spacing:.15rem}td,th{padding:11px 10px}th:last-child,td:last-child{width:96px}}
+  <meta name="theme-color" content="#4a2415">
+  <meta name="apple-mobile-web-app-title" content="潮向日报">
+  <title>潮向日报｜最新一期与历史目录</title>
+  <style id="daily-css">
+        :root{--ink:#2b1d14;--ink-soft:#5a4636;--muted:#8a7461;--paper:#f7f1e6;--paper-2:#efe5d3;--card:#fffaf2;--terra:#a8492a;--amber:#c27a2c;--bronze:#9c7a4a;--gold:#c9a063;--line:#e3d5bd;
+        --serif:'Songti SC','STSong','Noto Serif SC','Noto Serif CJK SC','Source Han Serif SC','Source Han Serif CN',SimSun,serif;
+        --sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;}
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{background:var(--paper)}
+        body{font-family:var(--sans);color:var(--ink);line-height:1.85;background:var(--paper);
+          background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1px),radial-gradient(rgba(120,80,40,.035) 1px,transparent 1px),linear-gradient(180deg,#f9f4ea,#f3eadb);
+          background-size:3px 3px,7px 7px,100% 100%;background-position:0 0,2px 3px,0 0;-webkit-font-smoothing:antialiased}
+        a{color:var(--terra)}
+        .hero{position:relative;overflow:hidden;text-align:center;color:#f8ecd9;padding:4.2rem 1.5rem 3rem;
+          background:radial-gradient(120% 90% at 50% 0%,#7a3a20 0%,#4a2415 55%,#2e170d 100%)}
+        .hero::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(255,220,170,.035) 0 1px,transparent 1px 6px);pointer-events:none}
+        .hero::after{content:'';position:absolute;left:50%;bottom:1.2rem;transform:translateX(-50%);width:min(680px,86%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+        .hero-title{font-family:var(--serif);font-size:2.9rem;font-weight:600;letter-spacing:1.1rem;padding-left:1.1rem;position:relative;color:#f6e7cf}
+        .hero-title b{color:var(--gold);font-weight:700}
+        .hero-subtitle{position:relative;font-size:.82rem;letter-spacing:.5rem;padding-left:.5rem;color:#d9bf98;margin:.4rem 0 1.6rem}
+        .hero-subtitle::before,.hero-subtitle::after{content:'—';margin:0 .8rem;color:var(--gold);opacity:.7}
+        .hero-theme{position:relative;font-family:var(--serif);font-size:1.22rem;line-height:1.75;max-width:680px;margin:0 auto 1.6rem;color:#fbefdc}
+        .hero-meta{position:relative;display:flex;justify-content:center;align-items:center;gap:1.1rem;flex-wrap:wrap;font-size:.85rem;color:#e2c9a4;letter-spacing:.05rem}
+        .hero-meta .sep{width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+        .hero-link{position:relative;display:inline-block;margin-top:1.3rem;padding:.35rem 1.1rem;border:1px solid rgba(201,160,99,.6);border-radius:999px;color:var(--gold);text-decoration:none;font-size:.82rem;letter-spacing:.1rem}
+        .hero-link:hover{background:rgba(201,160,99,.12)}
+        .overview,.key-changes,.content,.risk-follow{max-width:820px;margin:0 auto;padding-left:1.75rem;padding-right:1.75rem}
+        .overview{padding-top:3rem;padding-bottom:1.5rem}
+        .overview h2,.key-changes h2{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--ink);letter-spacing:.2rem;margin-bottom:1.1rem;display:flex;align-items:center;gap:.8rem}
+        .overview h2::after,.key-changes h2::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bronze),transparent)}
+        .overview p{font-family:var(--serif);font-size:1.02rem;line-height:2.05;color:var(--ink-soft);text-indent:2em}
+        .overview p::first-letter{color:var(--terra);font-size:1.5em;font-weight:700}
+        .key-changes{padding-bottom:2rem}
+        .key-changes ul{list-style:none;counter-reset:k}
+        .key-changes li{counter-increment:k;position:relative;padding:1rem 0 1rem 3.2rem;border-bottom:1px dashed var(--line);font-size:.96rem;color:var(--ink-soft)}
+        .key-changes li::before{content:counter(k,decimal-leading-zero);position:absolute;left:0;top:.85rem;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--amber);font-style:italic}
+        .key-changes .impact{margin-top:1.3rem;padding:1rem 1.2rem;background:linear-gradient(90deg,rgba(168,73,42,.08),rgba(168,73,42,0));border-left:3px solid var(--terra);font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1rem}
+        .risk-follow{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;padding-bottom:1rem}
+        .risk-follow .box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.4rem 1.4rem 1.1rem;position:relative;box-shadow:0 1px 0 #fff inset,0 10px 30px -18px rgba(90,50,20,.35)}
+        .risk-follow .box::before{content:'';position:absolute;top:0;left:1.4rem;right:1.4rem;height:2px;background:var(--terra)}
+        .risk-follow .box.follow::before{background:var(--bronze)}
+        .risk-follow .box h3{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:.12rem;margin-bottom:.7rem;color:var(--ink)}
+        .risk-follow .box ul{list-style:none}
+        .risk-follow .box li{position:relative;padding:.45rem 0 .45rem 1.1rem;font-size:.88rem;line-height:1.75;color:var(--ink-soft)}
+        .risk-follow .box li::before{content:'';position:absolute;left:0;top:1.05rem;width:5px;height:5px;transform:rotate(45deg);background:var(--terra)}
+        .risk-follow .box.follow li::before{background:var(--bronze)}
+        .content{padding-bottom:2.5rem}
+        .section-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin:3.2rem 0 .3rem;color:var(--amber);font-size:1rem}
+        .section-divider::before,.section-divider::after{content:'';width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--bronze))}
+        .section-divider::after{transform:scaleX(-1)}
+        .section-title{font-family:var(--serif);text-align:center;font-size:1.55rem;font-weight:600;letter-spacing:.35rem;color:var(--ink);margin-bottom:1.6rem}
+        .section-title .count{font-family:var(--sans);font-size:.75rem;letter-spacing:.05rem;font-weight:400;color:var(--muted);margin-left:.4rem;padding:.1rem .55rem;border:1px solid var(--line);border-radius:999px;vertical-align:middle}
+        .news-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1.6rem 1.7rem 1.3rem;margin-bottom:1.2rem;box-shadow:0 1px 0 #fff inset,0 14px 34px -22px rgba(90,50,20,.45);transition:transform .2s,box-shadow .2s}
+        .news-item:hover{transform:translateY(-2px);box-shadow:0 18px 40px -22px rgba(90,50,20,.55)}
+        .tags-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.8rem}
+        .tags-row span{display:inline-block;padding:.12rem .65rem;border-radius:2px;color:#fff;font-size:.7rem;letter-spacing:.08rem;font-weight:500}
+        .tags-row .cat-tag{background:transparent!important;color:var(--bronze);border:1px solid var(--gold)}
+        .news-title{font-family:var(--serif);font-size:1.2rem;font-weight:700;line-height:1.55;color:var(--ink);margin-bottom:.7rem}
+        .news-summary{font-size:.93rem;line-height:1.9;color:var(--ink-soft);margin-bottom:.9rem}
+        .insight,.biz-impact{font-size:.87rem;line-height:1.8;padding:.65rem .95rem;margin-bottom:.5rem;border-radius:2px}
+        .insight{background:#f6ead8;border-left:2px solid var(--amber);color:#5e3d1c}
+        .biz-impact{background:#f3e0d6;border-left:2px solid var(--terra);color:#6a2d18}
+        .insight strong,.biz-impact strong{font-family:var(--serif)}
+        .news-meta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.78rem;color:var(--muted);letter-spacing:.03rem}
+        .news-meta a{color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(168,73,42,.3)}
+        .news-meta a:hover{border-bottom-color:var(--terra)}
+        .footer{max-width:820px;margin:1rem auto 0;padding:2.4rem 1.5rem 3rem;text-align:center;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);letter-spacing:.05rem}
+        .footer b{font-family:var(--serif);color:var(--terra)!important}
+        @media (max-width:768px){
+          .hero{padding:3.2rem 1.2rem 2.6rem}.hero-title{font-size:2.2rem;letter-spacing:.7rem;padding-left:.7rem}
+          .hero-theme{font-size:1.05rem}.hero-meta{gap:.7rem;font-size:.78rem}
+          .overview,.key-changes,.content,.risk-follow{padding-left:1.1rem;padding-right:1.1rem}
+          .risk-follow{grid-template-columns:1fr}.news-item{padding:1.25rem 1.15rem 1rem}
+          .section-title{font-size:1.3rem;letter-spacing:.2rem}.section-divider::before,.section-divider::after{width:50px}
+          .key-changes li{padding-left:2.6rem}.overview p{font-size:.98rem}}
+    </style>
+  <style id="archive-css">
+    #archive{--soft:var(--ink-soft);padding:0 0 40px}
+    #archive header{text-align:center;padding:2.1rem 1.2rem 1.9rem;border-top:1px solid var(--line)}
+    #archive h2{font:600 1.6rem/1.6 var(--serif);color:var(--ink);letter-spacing:.25rem}
+    #archive .stats{color:var(--ink-soft);font-size:.9rem;letter-spacing:.06rem}
+    #archive .arch-nav{margin-top:.55rem;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap}
+    #archive .arch-nav a,#archive footer a{font:.9rem/1.6 var(--sans);color:var(--terra);text-decoration:underline;text-underline-offset:.22rem}
+    #archive .arch-nav a{border-left:1px solid var(--line);padding-left:1rem}
+    #archive table{width:calc(100% - 2.4rem);max-width:820px;margin:0 auto;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;box-shadow:0 14px 34px -22px rgba(90,50,20,.45)}
+    #archive th{font-family:var(--serif);text-align:left;padding:14px 18px;color:var(--terra);font-weight:600;letter-spacing:.15rem;border-bottom:2px solid var(--terra);font-size:.95em}
+    #archive td{padding:13px 18px;border-top:1px dashed var(--line);color:var(--soft);font-size:.93em}
+    #archive td:first-child{font-family:var(--serif);color:var(--amber);font-style:italic}
+    #archive tr:hover td{background:#f6ead8}
+    #archive td a{display:block;color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:600}
+    #archive td a:hover{color:var(--terra)}
+    #archive footer{text-align:center;margin-top:2.5rem;color:var(--muted);font-size:.82em}
+    #archive .updated{margin-top:6px}
+    #latest .hero-link{min-height:44px;display:inline-flex;align-items:center;padding:.35rem 1.25rem;color:#efd3a1}
+    #latest .tags-row{flex-wrap:wrap}
+    @media(max-width:600px){
+      #archive td,#archive th{padding:11px 9px}
+      #archive td:nth-child(2){padding:0 6px}
+      #archive td a{padding:12px 0}
+      #archive th:last-child,#archive td:last-child{white-space:nowrap;width:108px}
+    }
+    @media(max-width:375px){
+      #archive th:last-child,#archive td:last-child{display:none}
+      #latest .hero-meta{gap:.48rem;font-size:.74rem;letter-spacing:0}
+      #latest .hero-subtitle{letter-spacing:.27rem}
+    }
   </style>
 </head>
 <body>
-  <div class="container">
+<main id="latest">
+<div class="hero">
+    <div class="hero-title">潮 <b>向</b></div>
+    <div class="hero-subtitle">建材家居行业日报</div>
+    <div class="hero-theme">社区店计划翻倍，片区能多赚多少钱？</div>
+    <div class="hero-meta">
+        <span>2026-12-28 星期一</span>
+        <span class="sep"></span>
+        <span>6 条事件</span>
+        <span class="sep"></span>
+        <span>新增 5 条</span>
+    </div>
+    <a class="hero-link" href="#archive">查看历史日报 ↓</a>
+</div>
+
+
+<div class="overview">
+    <h2>◆ 今日概览</h2>
+    <p>一家社区店接了十单墙面翻新，街对面再开一家，两家合起来能接多少单？三棵树“马上住”提出明年把社区门店从6500家扩至1.3万家。对经销商来说，值得算的是新店带来了多少新住户，能不能让同一班师傅在附近多做一户。国家统计局最新数据给这笔账提了个醒。前11个月，规上家具制造业利润总额同比降幅收窄，营收降幅仍为9.9%。北京开放的社区适老化样板间提供了另一种获客思路。老人按一下开关，就能试出衣架降到多高才顺手。小店也可以先展示一处收纳改善，让住户带着自家柜子的尺寸来问价。若能保留原柜，只换挂杆就解决问题，顾客少花钱，门店也可能减少一次上门的开支。</p>
+</div>
+
+
+<div class="key-changes">
+    <h2>◆ 关键变化</h2>
+    <ul>
+<li>三棵树给出明年社区门店目标，扩店带来的新增完工量仍待验证。</li>
+<li>家具制造业累计利润总额同比降幅由52.4%收窄至41.7%，营业成本降幅仍小于营收降幅。</li>
+<li>北京11个区的33个适老化公共样板间已开放，衣柜取物、书桌借力都能现场体验。</li>
+    </ul>
+    <p class="impact">影响判断：如果师傅的时间主要花在路上，集中接单有机会摊薄交通成本。若瓶颈是缺件或调色返工，增加门店可能只会拉长排期。先把两种耗时分开记。</p>
+</div>
+
+
+<div class="risk-follow">
+    <div class="box risk">
+        <h3>⚠ 风险与不确定性</h3>
+        <ul><li>企业披露的网点数未区分持续接单与低活跃门店，不能用扩店目标倒推销量。</li>
+<li>把现场安装时长当成居民实际等待时间，会漏掉备货、基层处理和返场，影响交付承诺。</li></ul>
+    </div>
+    <div class="box follow">
+        <h3>👁 后续关注</h3>
+        <ul><li>三棵树后续是否披露活跃门店数、同店完工量或服务收入？</li>
+<li>家具业全年数据中，营业成本降幅能否追上营收降幅？</li>
+<li>社区试用后，有多少家庭付费改造，多少能保留原柜一次装完？</li>
+<li>欧派年报披露的海外收入基数是多少，后续回款能否跟上销售增长？</li></ul>
+    </div>
+</div>
+
+<div class="content">
+<div class="section-divider">★</div>
+<h2 class="section-title">今日头条 <span class="count">1条</span></h2>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#8a6a4a">延续</span>
+                <span class="cat-tag">涂料与社区焕新</span>
+            </div>
+            <h3 class="news-title">三棵树“马上住”拟在2027年把社区门店扩至1.3万家</h3>
+            <p class="news-summary">12月25日，界面新闻报道，三棵树马上住焕新事业部负责人称，业务已覆盖311个城市、6500家社区门店，计划于2027年扩至1.3万家。此前北京商报披露的是截至10月超过6000家。本次补充了企业对明年网点规模的目标，报道未给出实际营业门店占比、单店完工单量或盈利数据。</p>
+            <div class="insight"><strong>💡 洞察：</strong>同一片区多一个接单点，可能让师傅少跑远路，也可能让两家店分同一批客户。区分这两种结果，得看整个片区多做完了多少单。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>先按小区合并重复咨询，再把墙面翻新和厨卫轻改分开统计。增设服务点前后，同步核对片区已收款户数、每户往返工时和新增固定开支。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月25日（报道）</span>
+                <span class="sources"><a href="https://www.jiemian.com/article/15485347.html" target="_blank" rel="noopener noreferrer">界面新闻·负责人表述</a> · <a href="https://finance.eastmoney.com/a/202612243963540646.html" target="_blank" rel="noopener noreferrer">北京商报·10月口径</a></span>
+            </div>
+        </div>
+<div class="section-divider">♥</div>
+<h2 class="section-title">行业脉搏 <span class="count">2条</span></h2>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">收纳与适老化</span>
+            </div>
+            <h3 class="news-title">北京33个社区适老化样板间开放，衣柜可现场试用升降衣架</h3>
+            <p class="news-summary">12月27日，央视新闻报道，北京33个居家适老化改造公共样板间已全部建成并免费开放，覆盖11个区，多数与区域养老服务中心、社区养老驿站等结合建设。石景山区老山东里约40平方米的样板间里，老人可以按开关调节衣柜内电动衣架的高度，书桌配有可供借力的握把和防掉落挡板。部分样板间还提供改造咨询和供应商对接。</p>
+            <div class="insight"><strong>💡 洞察：</strong>消费者现场能试出衣服是否够得着，回家后却未必装得下同一套五金。旧柜的净宽、门扇开启空间和承载条件，都会改变方案。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>先让住户试挂常穿的衣物，再量旧柜。能下移挂杆解决的就单独报价，需要升降件的再核安装条件。记录试用后实际付费改造的户数。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月27日（报道）</span>
+                <span class="sources"><a href="https://news.bjd.com.cn/2026/12/27/12082869.shtml" target="_blank" rel="noopener noreferrer">央视新闻·京报网转载</a></span>
+            </div>
+        </div>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#c27a2c">值得关注</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">定制出海</span>
+            </div>
+            <h3 class="news-title">欧派把海外收入增长和年末资产负债率写进同一份考核表</h3>
+            <p class="news-summary">12月21日，欧派家居董事会通过2027年度“提质增效重回报”2.0行动方案。公司以2026年全年经审计数据为基数，设定海外收入保持增长、年末资产负债率不高于50%的目标。方案提出根据各地户型、收纳习惯和环保认证要求调整产品，完善海外安装交付，并综合评估关税、物流和采购条件后再推进产能布局。</p>
+            <div class="insight"><strong>💡 洞察：</strong>这两项是经营目标。即使销售增长、负债率受控，单个项目仍可能因跨境补件、现场返工和尾款拖延占用现金。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>首批样柜交给当地安装团队试装，记录缺件清单、本地可替换件和从发货到收尾款的天数。补件等待过长的款式先改结构，再扩品种。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月21日（董事会通过）</span>
+                <span class="sources"><a href="https://stockmc.xueqiu.com/202612/603833_20261222_3VYR.pdf#page=1" target="_blank" rel="noopener noreferrer">欧派家居公告（2026-112）</a> · <a href="https://www.homelifestyle.cn/thread-1377672-1-1.html" target="_blank" rel="noopener noreferrer">万叶千家·12月27日报道</a></span>
+            </div>
+        </div>
+<div class="section-divider">⚡</div>
+<h2 class="section-title">趋势与信号 <span class="count">1条</span></h2>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">涂料零售</span>
+            </div>
+            <h3 class="news-title">关西涂料土耳其业务更名后，原有调色网络如何衔接？</h3>
+            <p class="news-summary">12月15日至16日，关西涂料旗下更名后的土耳其全资子公司在安塔利亚召开经销商大会，介绍2027年增长策略。行业媒体披露，该公司业务覆盖建筑、木器等涂料，拥有超过5000个零售点及3800套水性调色系统。中外涂料网25日报道，公司董事长表示将延续迪洛瓦西生产基地运营和既有经销商合作体系。</p>
+            <div class="insight"><strong>💡 洞察：</strong>零售点和调色设备是两种统计单位。对于几年后还要补刷的客户，真正有用的是原色号能否查回、换店后能否复配。渠道延续本身无法证明补色效果。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>挑一个已完工项目，让另一家门店凭原订单找回基漆、配方和批次，先做小样与旧墙比对。若旧墙已褪色，局部补刷和整面重涂要分别说明效果与费用。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月15日至16日（会议）</span>
+                <span class="sources"><a href="https://www.27580.cn/important/211798.html" target="_blank" rel="noopener noreferrer">中外涂料网·渠道安排</a> · <a href="https://chemexworld.com/en/news/kansai-polisan-boya-meets-dealers-in-antalya-to-share-growth-strategies" target="_blank" rel="noopener noreferrer">化工行业媒体·调色网络</a></span>
+            </div>
+        </div>
+<div class="section-divider">⚖</div>
+<h2 class="section-title">政策与数据 <span class="count">2条</span></h2>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a8492a">战略级</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">家具制造</span>
+            </div>
+            <h3 class="news-title">规上家具业利润降幅收窄10.7个百分点，营收降幅没变</h3>
+            <p class="news-summary">12月27日，国家统计局公布前11个月工业企业数据。全国规模以上家具制造业营业收入4771.2亿元，同比下降9.9%，营业成本3956.5亿元，下降9.3%，利润总额135.5亿元，下降41.7%。对照前10个月，营收降幅持平，利润总额降幅从52.4%收窄了10.7个百分点。统计范围涵盖家具制造业多个品类。</p>
+            <div class="insight"><strong>💡 洞察：</strong>按累计值粗算，每百元营收对应利润总额约2.84元。成本降得比收入慢，利润依然承压。仅凭两份累计报表，不能断言11月定制订单回暖，也看不出哪类门店赚钱。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>将近期完工的橱衣柜订单按一次装完和需要补件分组。同等合同额下，比一比扣除补件运费、二次安装费后的实收余额，再定下一轮促销折扣。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月27日（发布）</span>
+                <span class="sources"><a href="https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261227_1966160.html" target="_blank" rel="noopener noreferrer">国家统计局·前11个月表3</a> · <a href="https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html" target="_blank" rel="noopener noreferrer">前10个月表3</a></span>
+            </div>
+        </div>
+<div class="news-item">
+            <div class="tags-row">
+                <span class="grade-tag" style="background:#a39482">参考</span>
+                <span class="status-tag" style="background:#6b7d4f">新增</span>
+                <span class="cat-tag">家具标准</span>
+            </div>
+            <h3 class="news-title">家用护理床等七项国标完成审定，选品还要核对适用范围</h3>
+            <p class="news-summary">12月25日，全国家具行业标准化工作会暨全国家具标委会第四届三次全会在杭州举行。据万叶千家报道，会议同期完成《家具 讲桌台》《智能座椅》《家用护理床》等七项国家标准审定。会上另行通报，全年有七项国家标准和十三项行业标准立项，七项国家标准和七项行业标准发布，明年计划推进二十余项标准制修订。</p>
+            <div class="insight"><strong>💡 洞察：</strong>会议审定与全年发布是两套统计，项数相同也不能据此认定是同一批。护理床、座椅的标准也无法直接证明升降衣架或整柜性能。</div>
+            <div class="biz-impact"><strong>🎯 业务影响：</strong>给适老收纳产品建一张核对表，逐项填明执行标准、适用产品、送检型号和实测项目。只有五金件报告时，门店就把说明限定在该部件。</div>
+            <div class="news-meta">
+                <span class="date">2026年12月25日（审定）</span>
+                <span class="sources"><a href="https://www.homelifestyle.cn/thread-1377638-1-1.html" target="_blank" rel="noopener noreferrer">万叶千家·家具标委会会议报道</a></span>
+            </div>
+        </div>
+</div>
+<div class="footer"><p>各条事实来源见原文链接。洞察、业务影响及后续关注为编辑判断。</p><p style="margin-top:0.5rem">潮向 · 建材家居行业日报</p></div>
+</main>
+<section id="archive" aria-labelledby="archive-title">
     <header>
-      <h1>建材家居「潮向」日报</h1>
-      <p class="subtitle">每日建材家居行业情报速递</p>
-      <div class="stats">共收录 170 期日报</div>
+      <h2 id="archive-title">历史日报</h2>
+      <div class="arch-nav"><span class="stats">共收录 170 期日报</span><a href="#latest">返回最新一期 ↑</a></div>
     </header>
 
     <table>
@@ -899,9 +1131,9 @@
     </table>
 
     <footer>
-      <p>由 CodeAct 自动生成并上传</p>
+      <a href="#latest">返回最新一期 ↑</a>
       <p class="updated">最后更新: 2026-12-28</p>
     </footer>
-  </div>
+</section>
 </body>
 </html>
